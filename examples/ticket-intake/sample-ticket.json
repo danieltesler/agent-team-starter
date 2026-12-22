@@ -1,0 +1,11 @@
+{
+  "id": "T-1042",
+  "requester": {
+    "name": "  Alex Example ",
+    "email": "Alex@Example.COM"
+  },
+  "subject": " Cannot log in ",
+  "body": "<b>Hello</b>, the login page says \"try again\".",
+  "priority": "URGENT",
+  "created_at": "2026-01-15T09:30:00+02:00"
+}
